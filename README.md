@@ -1,7 +1,5 @@
 # SeeDataStructure
 
-**让我看看你的代码!** — *Let me see your code!*
-
 A graphical front-end for the [GDB](https://www.gnu.org/software/gdb/) debugger, built with Qt5. SeeDataStructure (Seer) provides a modern GUI for debugging C/C++ programs, with specialized tools for visualizing data structures, memory, and program state during execution.
 
 ---
